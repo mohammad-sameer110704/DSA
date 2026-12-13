@@ -5,7 +5,7 @@
     "name": "Array",
     "tagId": "5"
   },
-  "updatedAt": "2026-11-19T14:25:03.464Z",
+  "updatedAt": "2026-12-13T04:56:43.864Z",
   "problems": [
     {
       "frontendId": "1",
@@ -383,7 +383,7 @@
           "filename": "1752-check-if-array-is-sorted-and-rotated.py",
           "path": "1752-check-if-array-is-sorted-and-rotated/1752-check-if-array-is-sorted-and-rotated.py",
           "sha": "84ff60925915300e75566dd6a87b3d945265ca75",
-          "lastSyncedAt": "2026-11-08T06:46:42.660Z"
+          "lastSyncedAt": "2026-12-13T04:56:43.864Z"
         }
       ]
     },
