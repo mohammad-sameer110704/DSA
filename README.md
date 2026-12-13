@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 26 | 18 | 8 | 0 |
+| 27 | 18 | 9 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 16 |
+| 1 days | 4 days | 17 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-21 | 3 |
 | 2026-09-22 | 2 |
 | 2026-09-23 | 1 |
 | 2026-09-25 | 1 |
@@ -29,27 +28,28 @@ Contains topicwise list of solved problems.
 | 2026-11-06 | 2 |
 | 2026-11-08 | 1 |
 | 2026-11-17 | 1 |
+| 2026-11-19 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 18 | 69% |
-| Two Pointers | 10 | 38% |
-| String | 8 | 31% |
-| Hash Table | 7 | 27% |
-| Math | 4 | 15% |
+| Array | 19 | 70% |
+| Two Pointers | 10 | 37% |
+| String | 8 | 30% |
+| Hash Table | 7 | 26% |
+| Math | 5 | 19% |
 | Sorting | 4 | 15% |
-| Binary Search | 2 | 8% |
-| Bit Manipulation | 2 | 8% |
-| Divide and Conquer | 2 | 8% |
-| Dynamic Programming | 2 | 8% |
+| Binary Search | 2 | 7% |
+| Bit Manipulation | 2 | 7% |
+| Divide and Conquer | 2 | 7% |
+| Dynamic Programming | 2 | 7% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 19 |
+| [Array](Topics/array/) | 20 |
 | [Binary Search](Topics/binary-search/) | 2 |
 | [Bit Manipulation](Topics/bit-manipulation/) | 2 |
 | [Boyer–Moore Majority Vote Algorithm](Topics/boyer-moore-majority-vote-algorithm/) | 1 |
@@ -57,11 +57,16 @@ Contains topicwise list of solved problems.
 | [Counting](Topics/counting/) | 1 |
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
+| [Enumeration](Topics/enumeration/) | 1 |
 | [Greedy](Topics/greedy/) | 1 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 5 |
+| [Math](Topics/math/) | 6 |
+| [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
+| [Primality Test](Topics/primality-test/) | 1 |
+| [Prime Number Sieve](Topics/prime-number-sieve/) | 1 |
+| [Sieve Theory](Topics/sieve-theory/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
