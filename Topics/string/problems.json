@@ -5,7 +5,7 @@
     "name": "String",
     "tagId": "10"
   },
-  "updatedAt": "2026-12-25T16:06:11.266Z",
+  "updatedAt": "2026-12-29T15:11:12.369Z",
   "problems": [
     {
       "frontendId": "3",
@@ -184,6 +184,26 @@
           "path": "0344-reverse-string/0344-reverse-string.py",
           "sha": "aad9c07b8c6f707f69b7674552a61d62dadad28b",
           "lastSyncedAt": "2026-12-25T16:06:11.266Z"
+        }
+      ]
+    },
+    {
+      "frontendId": "1903",
+      "title": "Largest Odd Number in String",
+      "slug": "largest-odd-number-in-string",
+      "problemName": "1903-largest-odd-number-in-string",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/largest-odd-number-in-string/",
+      "folderPath": "1903-largest-odd-number-in-string/",
+      "readmePath": "1903-largest-odd-number-in-string/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "1903-largest-odd-number-in-string.py",
+          "path": "1903-largest-odd-number-in-string/1903-largest-odd-number-in-string.py",
+          "sha": "b63bd52b7ee648179658c375835ff9490ab07a21",
+          "lastSyncedAt": "2026-12-29T15:11:12.369Z"
         }
       ]
     }
