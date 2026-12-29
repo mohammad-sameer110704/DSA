@@ -5,17 +5,16 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 27 | 18 | 9 | 0 |
+| 28 | 19 | 9 | 0 |
 
 ## Activity
 
 | Current Streak | Best Streak | Active Days |
 | ---: | ---: | ---: |
-| 1 days | 4 days | 17 |
+| 1 days | 4 days | 18 |
 
 | Date | Problems |
 | --- | ---: |
-| 2026-09-22 | 2 |
 | 2026-09-23 | 1 |
 | 2026-09-25 | 1 |
 | 2026-09-27 | 1 |
@@ -29,17 +28,18 @@ Contains topicwise list of solved problems.
 | 2026-11-08 | 1 |
 | 2026-11-17 | 1 |
 | 2026-11-19 | 1 |
+| 2026-12-29 | 1 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 19 | 70% |
-| Two Pointers | 10 | 37% |
-| String | 8 | 30% |
-| Hash Table | 7 | 26% |
-| Math | 5 | 19% |
-| Sorting | 4 | 15% |
+| Array | 19 | 68% |
+| Two Pointers | 10 | 36% |
+| String | 9 | 32% |
+| Hash Table | 7 | 25% |
+| Math | 6 | 21% |
+| Sorting | 4 | 14% |
 | Binary Search | 2 | 7% |
 | Bit Manipulation | 2 | 7% |
 | Divide and Conquer | 2 | 7% |
@@ -58,10 +58,10 @@ Contains topicwise list of solved problems.
 | [Divide and Conquer](Topics/divide-and-conquer/) | 2 |
 | [Dynamic Programming](Topics/dynamic-programming/) | 2 |
 | [Enumeration](Topics/enumeration/) | 1 |
-| [Greedy](Topics/greedy/) | 1 |
+| [Greedy](Topics/greedy/) | 2 |
 | [Hash Table](Topics/hash-table/) | 8 |
 | [Knuth–Morris–Pratt Algorithm](Topics/knuth-morris-pratt-algorithm/) | 1 |
-| [Math](Topics/math/) | 6 |
+| [Math](Topics/math/) | 7 |
 | [Number Theory](Topics/number-theory/) | 1 |
 | [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Primality Test](Topics/primality-test/) | 1 |
@@ -70,7 +70,7 @@ Contains topicwise list of solved problems.
 | [Simulation](Topics/simulation/) | 1 |
 | [Sliding Window](Topics/sliding-window/) | 1 |
 | [Sorting](Topics/sorting/) | 4 |
-| [String](Topics/string/) | 9 |
+| [String](Topics/string/) | 10 |
 | [String Matching](Topics/string-matching/) | 1 |
 | [Trie](Topics/trie/) | 1 |
 | [Two Pointers](Topics/two-pointers/) | 10 |
